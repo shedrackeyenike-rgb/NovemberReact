@@ -32,7 +32,7 @@ createRoot(document.getElementById('root')).render(
     <Thirdbody/>
     <Fourthbody/> */}
     {/* <Sup/> */}
-    {/* <Newproj/> */}
+    <Newproj/>
     
     
     
@@ -48,7 +48,7 @@ createRoot(document.getElementById('root')).render(
 
     {/* <login/> */}
 
-    <Jumia/>
+    {/* <Jumia/> */}
     
 
 
