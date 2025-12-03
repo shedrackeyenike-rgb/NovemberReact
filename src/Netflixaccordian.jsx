@@ -14,7 +14,7 @@ function Netflixaccordian() {
         <div className='h-[650px] w-[70%] flex flex-col items-center justify-center'>
             <div className='h-fit w-full'>
                 <div onClick={()=> {sethynea(!Hynea); setjae(false); setsup(false)}} className='h-[100px] w-full bg-gray-950 flex justify-between p-[10px] items-center'>
-                    <h1 className='text-[45px] text-white font-bold'>What is Netflix</h1>
+                    <h1 className='text-[45px] text-white font-bold'>What is Moviebox</h1>
                     <h1 className={`text-[70px] text-white font-extrabold transition-transform duration-700 ${Hynea ? " rotate-50" : ""}`}>+</h1>
                 </div>
                 <div className={`w-full bg-gray-950 text-[20px] text-white transition-all duration-700 overflow-hidden ${Hynea ? "h-[220px] opacity-100" : "h-0 opacity-0" }`}>
