@@ -1,0 +1,1 @@
+export const MakewerunText = `Article evident arrived express highest men did boy. Mistress sensible entirely am so. Quick can manor smart money hopes worth too. Comfort produce husband boy her had hearing. `

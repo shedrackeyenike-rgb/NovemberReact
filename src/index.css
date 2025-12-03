@@ -1,0 +1,124 @@
+/* .Obi{
+  height: 200px;
+  width: 300px;
+  background-color: red;
+} */
+body{
+  padding: 0;
+  margin: 0;
+}
+.logo{
+  height: 120px;
+  width: 100%;
+  background-color: yellow;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.word{
+  font-size: 35px;
+  font-weight: bold;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: white;
+}
+.ol{
+  display: flex;
+  gap: 10px;
+  list-style: none;
+}
+.ol a{
+  text-decoration: none;
+  font-size: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  color: white;
+}
+.ol a:hover{
+  color: blue;
+}
+.second{
+  height: 150px;
+  width: 100%;
+  background-color: transparent;
+  display: flex;
+  gap: 5px;
+}
+.one{
+  height: inherit;
+  width: 23.3%;
+  background-color: pink;
+}
+.two{
+  height: inherit;
+  width: 23.3%;
+  background-color: red;
+}
+.three{
+  height: inherit;
+  width: 23.3%;
+  background-color: blueviolet;
+}
+.four{
+  height: inherit;
+  width: 30%;
+  background-color: aqua;
+}
+.third{
+  height: 180px;
+  width: 100%;
+  background-color: teal;
+  display: flex;
+}
+.first{
+  height: inherit;
+  width: 50%;
+  background-color: chartreuse;
+}
+.split{
+  height: inherit;
+  width: 50%;
+  background-color: skyblue;
+}
+.hey1{
+  height: 90px;
+  width: 100%;
+  background-color: brown;
+}
+.hey2{
+  height: 90px;
+  width: 100%;
+  background-color: slateblue;
+}
+.fourth{
+  height: 180px;
+  width: 100%;
+  background-color: coral;
+  display: flex;
+}
+.sin{
+  height: inherit;
+  width: 25%;
+  background-color: royalblue;
+}
+.man{
+  height: inherit;
+  width: 50%;
+  background-color: powderblue;
+}
+.up{
+  height: 90px;
+  width: 100%;
+  background-color: olive
+}
+.down{
+  height: 90px;
+  width: 100%;
+  background-color: aqua;
+}
+.girl{
+  height: inherit;
+  width: 25%;
+  background-color: navy;
+}

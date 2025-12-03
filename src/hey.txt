@@ -1,0 +1,20 @@
+1 import React from 'react'
+2
+3
+const Child ((text1, icons)) -> (
+return (
+<div className= w-[30%] bg-white border-b-[15px] border-sky-700 flex flex-col justify-center items-center gap-5">
+4 456780 9
+<div className= h-[100px] w-[100px] bg-sky-400 rounded-full grid place-items-center>(icons)</div>
+<h2 className='text-2x1'>{text1)</h2>
+<p className= text-center px-2.5'>Sample text. Click to select the text box. Click again or double click to start editing the text.</p>
+</div>
+10
+11 )
+12}
+13
+14 export default Child
+
+
+
+
