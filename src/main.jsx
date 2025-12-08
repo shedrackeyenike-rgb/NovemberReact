@@ -23,6 +23,9 @@ import WrapHeader from './wrapHeader'
 import Wednesday from './Wednesday'
 import Thursday from './Thursday'
 import Jumia from './Jumia'
+// import Receivinjumia from './Receivinjumia'
+import Navofjumia from './Navofjumia'
+import Receiverjumia from './Receiverjumia'
 
 
 createRoot(document.getElementById('root')).render(
@@ -32,7 +35,7 @@ createRoot(document.getElementById('root')).render(
     <Thirdbody/>
     <Fourthbody/> */}
     {/* <Sup/> */}
-    <Newproj/>
+    {/* <Newproj/> */}
     
     
     
@@ -84,6 +87,14 @@ createRoot(document.getElementById('root')).render(
     </Routes>
     </BrowserRouter>
   </Wrapcontext> */}
+
+  <BrowserRouter>
+  <Navofjumia/>
+  <Routes>
+    <Route path='/' element={<Jumia/>}/>
+    <Route path='/about' element={<Receiverjumia/>}/>
+  </Routes>
+  </BrowserRouter>
 
 
      
