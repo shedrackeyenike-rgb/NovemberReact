@@ -26,6 +26,7 @@ import Jumia from './Jumia'
 // import Receivinjumia from './Receivinjumia'
 import Navofjumia from './Navofjumia'
 import Receiverjumia from './Receiverjumia'
+import Hotel from './Hotel'
 
 
 createRoot(document.getElementById('root')).render(
@@ -52,6 +53,8 @@ createRoot(document.getElementById('root')).render(
     {/* <login/> */}
 
     {/* <Jumia/> */}
+
+    <Hotel/>
     
 
 
@@ -88,13 +91,13 @@ createRoot(document.getElementById('root')).render(
     </BrowserRouter>
   </Wrapcontext> */}
 
-  <BrowserRouter>
+  {/* <BrowserRouter>
   <Navofjumia/>
   <Routes>
     <Route path='/' element={<Jumia/>}/>
     <Route path='/about' element={<Receiverjumia/>}/>
   </Routes>
-  </BrowserRouter>
+  </BrowserRouter> */}
 
 
      

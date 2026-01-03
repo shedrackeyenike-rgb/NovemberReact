@@ -3,7 +3,7 @@
   width: 300px;
   background-color: red;
 } */
-body{
+/* body{
   padding: 0;
   margin: 0;
 }
@@ -121,4 +121,12 @@ body{
   height: inherit;
   width: 25%;
   background-color: navy;
+} */
+
+.scrollbar-hide::-webkit-scrollbar{
+  display: none;
+}
+.scrollbar-hide{
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
